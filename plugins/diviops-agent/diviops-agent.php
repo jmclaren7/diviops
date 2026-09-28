@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: DiviOps Agent
- * Plugin URI: https://diviops.com/
+ * Plugin URI: https://github.com/jmclaren7/diviops
  * Description: Connect your AI assistant to WordPress to build and maintain native Divi 5 sites. Requires the separate DiviOps MCP server. Fork with third-party add-on module discovery; WordPress.org updates disabled.
  * Version: 1.5.57.1
  * Update URI: false
