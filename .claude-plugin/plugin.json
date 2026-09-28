@@ -17,5 +17,18 @@
     "design",
     "ai-agent",
     "diviops"
-  ]
+  ],
+  "mcpServers": {
+    "diviops": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/diviops-server/bundle/diviops-mcp.mjs"
+      ],
+      "env": {
+        "WP_URL": "${WP_URL}",
+        "WP_USER": "${WP_USER}",
+        "WP_APP_PASSWORD": "${WP_APP_PASSWORD}"
+      }
+    }
+  }
 }
