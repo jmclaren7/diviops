@@ -2,8 +2,9 @@
 /**
  * Plugin Name: DiviOps Agent
  * Plugin URI: https://diviops.com/
- * Description: Connect your AI assistant to WordPress to build and maintain native Divi 5 sites. Requires the separate DiviOps MCP server.
- * Version: 1.5.64
+ * Description: Connect your AI assistant to WordPress to build and maintain native Divi 5 sites. Requires the separate DiviOps MCP server. Fork with third-party add-on module discovery; WordPress.org updates disabled.
+ * Version: 1.5.64.1
+ * Update URI: false
  * Author: oaris.de
  * Author URI: https://oaris.de
  * Text Domain: diviops-agent
@@ -84,7 +85,7 @@ class DiviOps_Agent {
 	 * Plugin version — surfaced in /handshake for self-diagnosis only;
 	 * server no longer gates on it (capability map is the gate).
 	 */
-	const VERSION = '1.5.64';
+	const VERSION = '1.5.64.1';
 
 	/**
 	 * Minimum MCP server version this plugin is compatible with.
